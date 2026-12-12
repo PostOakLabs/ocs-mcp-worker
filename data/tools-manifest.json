@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "1.5.0",
-    "updated": "2026-08-30",
+    "updated": "2026-12-12",
     "toolCount": 35,
     "site": "https://omegacentauri.me",
     "note": "Two distinct deeplink namespaces exist, and this manifest's `inputs` describe namespace (2) unless a `hash_params` field says otherwise: (1) `tools/<slug>.html#<key>=<val>&...` — the tool's own saveHash()/loadHash() keys, frequently log10 (flagged per-key with \"LOG10\" in `desc` or \"log10\": true) and always the raw slider state; (2) `tools/<slug>.html#in=<base64url(JSON)>` — decoded by data/prefill.js into window.OCS_APPLY_PREFILL(obj), which 22 of 35 catalog tools define, and which always takes LINEAR, human-named keys (e.g. mass_solar, distance_kpc) regardless of what the underlying hash key or its units are. `inputs` in this manifest documents namespace (2)'s keys when a tool defines OCS_APPLY_PREFILL; where namespace (1)'s hash keys differ in name and/or scale from the `inputs` keys, a `hash_params` field lists the real hash keys with their log10 flags. Tools with no `hash_params` field and no divergence note use the same keys/scale in both namespaces.",
@@ -111,7 +111,7 @@
         },
         "dist": {
           "type": "number",
-          "desc": "OC distance kpc (linear, default 5.43)"
+          "desc": "OC distance kpc (linear, default 5.49)"
         },
         "crowding": {
           "type": "number",
@@ -154,7 +154,7 @@
         },
         "dist": {
           "type": "number",
-          "desc": "OC distance kpc (linear, default 5.43)"
+          "desc": "OC distance kpc (linear, default 5.49)"
         }
       },
       "citations": [
@@ -269,7 +269,7 @@
       "category": "imbh-evidence",
       "register": "peer-reviewed",
       "widget": true,
-      "description": "Characteristic strain tracks for IMRI/EMRI/IMBH-IMBH compact binaries overlaid on analytic detector sensitivity curves spanning PTA (nHz) to next-generation ground-based (kHz). Default shows both ωCen IMBH bounds (8,200 M☉ Häberle and 6,000 M☉ Bañares) at 5.43 kpc. The category-page anchor for multi-messenger GW workflows.",
+      "description": "Characteristic strain tracks for IMRI/EMRI/IMBH-IMBH compact binaries overlaid on analytic detector sensitivity curves spanning PTA (nHz) to next-generation ground-based (kHz). Default shows both ωCen IMBH bounds (8,200 M☉ Häberle and 6,000 M☉ Bañares) at 5.49 kpc. The category-page anchor for multi-messenger GW workflows.",
       "inputs": {
         "m1": {
           "type": "number",
@@ -281,7 +281,7 @@
         },
         "dist": {
           "type": "number",
-          "desc": "Distance kpc (linear, default 5.43)"
+          "desc": "Distance kpc (linear, default 5.49)"
         },
         "spin": {
           "type": "number",
@@ -310,7 +310,7 @@
         },
         "DL": {
           "type": "number",
-          "desc": "Lens distance kpc (linear, default 5.43)"
+          "desc": "Lens distance kpc (linear, default 5.49)"
         },
         "DS": {
           "type": "number",
@@ -837,7 +837,7 @@
         },
         "distance_kpc": {
           "type": "number",
-          "desc": "Distance kpc (linear, e.g. 5.43 for OC)"
+          "desc": "Distance kpc (linear, e.g. 5.49 for OC)"
         }
       },
       "hashNote": "Prefill input mass_solar is linear (auto-converted); distance_kpc is linear. The raw URL hash key for mass is #lm= and stores log10(M☉) — pass log10 if building a hash deep-link by hand.",
