@@ -6,10 +6,10 @@ export default {
   "system": "risc0",
   "receiptFormat": "groth16-bn254",
   "imageId": "sha256:a1a0bc89b5b1febaeda3519f6dbade0fa5ac16beeb143c4e1b01689573567bc6",
-  "seal": "K4Tp3UXI8w//zJr3fYTrVGLgEFZeWQ7J5HTSpggLdlsqPnEyObzr90bvtpsoMvYEEDXm98vE6iuUSFWpto/1NStMADgtxPtM04MKxVg9hoxiXbulGtVMQtg/zFbGMxNmDj1AiUJi726V8VnOE+uLNiA/jtzu3HCGKaS2bopJgqMLqZ4VPdnunOpiRg0R46Y9azYZQI2mLQY1jWyU3E4eqR91PiOa18csnGqK68Cl6BCKq4uFRZb8nZTq77M8weGMEU2gbYIM9AwM1OCR/WWLumGpF8VPQNz0DgwGveFwr4MTW2RAYLTt6xv7vQLH2ujgGGnbG/g+x6O5OnIII19NDw==",
+  "seal": "D1PfSO1PuN41ASDVuE/CIOin6fcKNm3ak+VOoOtMdooWXKEOLnqhUf2tprbZfFPshxcI9BH9JTl1+EAeAL39NyqMP/iPzenCrpKpY1h00hW7yiXb1cj3kVZYKH0nXJEyGLc+03SW0NiDKgdW7suE5AsBFrRt4fkjrLDnbihQEAAdLENvUAZHEZU0PXrQ3m+7cs4QsbFNjIP+/84acO+6NxKpykWWUEOnhJBuYH8cEMc+ZghnQWPZZfHlp4kiP1LZG820E0qo75ZbeheXGwXp9mVfYttVrVU/tfa/9oKVZasKeIGo5NYdl97a0Lvce1b/jIke3ZWgrjXduKWqu7Tbng==",
   "journal": {
     "chaingraph_version": "0.4.0",
-    "kernel_digest": "sha256:5d3ba0bc728eeadae8b2ab711f0a49a2c6d4fb0a094fc65180f211bb2ca4ad7a",
+    "kernel_digest": "sha256:12fcf1884de0969ac971ecbbd0672e297ef2313dd1c5425c0aaeeb0fb6c6ab0c",
     "output": {
       "allowed_window_M_solar": {
         "lower": 8200,
