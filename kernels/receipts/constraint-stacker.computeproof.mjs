@@ -6,13 +6,13 @@ export default {
   "system": "risc0",
   "receiptFormat": "groth16-bn254",
   "imageId": "sha256:a1a0bc89b5b1febaeda3519f6dbade0fa5ac16beeb143c4e1b01689573567bc6",
-  "seal": "D1PfSO1PuN41ASDVuE/CIOin6fcKNm3ak+VOoOtMdooWXKEOLnqhUf2tprbZfFPshxcI9BH9JTl1+EAeAL39NyqMP/iPzenCrpKpY1h00hW7yiXb1cj3kVZYKH0nXJEyGLc+03SW0NiDKgdW7suE5AsBFrRt4fkjrLDnbihQEAAdLENvUAZHEZU0PXrQ3m+7cs4QsbFNjIP+/84acO+6NxKpykWWUEOnhJBuYH8cEMc+ZghnQWPZZfHlp4kiP1LZG820E0qo75ZbeheXGwXp9mVfYttVrVU/tfa/9oKVZasKeIGo5NYdl97a0Lvce1b/jIke3ZWgrjXduKWqu7Tbng==",
+  "seal": "HwQ1wsrgRFah/kwrrdJmV0UZ1k0zrhlel51mM4YXoW0KHZl98ICdLhmPfvoQCEKwkps+nA2+w6dvFalnKY1fwSxgvFn/5fpH9/P6EwcT9/NLxxl86dJMuWoyWvs9GXiDG/3ASZy8ZldHt7NqaQLOws4E5w0h7tsJUujbhhZI9MsE24/seUoPBhkL9dioKiSbORF6/UgZdCz3bjLFSSGMVwppbUIrseFbBqvgJ/KXnZqWfV+qC0R3Q8DcCSSGr8u+Gom41L9DI8+EcZ46QwYFbQYKG9RaqTwpGbl7/slyMtcISvzPTvkI8mKHpK8JNmtbLU+t2Uyc93rwiwAAK4ysvg==",
   "journal": {
     "chaingraph_version": "0.4.0",
-    "kernel_digest": "sha256:12fcf1884de0969ac971ecbbd0672e297ef2313dd1c5425c0aaeeb0fb6c6ab0c",
+    "kernel_digest": "sha256:662112d6d199ca6989f8d0d1e8babb23b15a3bcc2917a2d1d151c644dd04ccd3",
     "output": {
       "allowed_window_M_solar": {
-        "lower": 8200,
+        "lower": 32000,
         "upper": 709
       },
       "constraint_lanes_active": [
@@ -23,13 +23,13 @@ export default {
         "nbody"
       ],
       "epsilon_adaf": 0.001,
-      "lower_bound_source": "Häberle et al. 2024",
-      "n_constraints_active": 10,
+      "lower_bound_source": "Hénault-Brunet, Hayduk & Thompson 2026",
+      "n_constraints_active": 13,
       "rho_inf_kg_m3": 1e-21,
       "tension_detected": true,
       "tension_direction": "lower_bound_exceeds_upper_limit",
       "upper_limit_source": "Chen et al. 2025",
-      "verdict": "tension — Häberle et al. 2024 (8,200 M☉) exceeds Chen et al. 2025 (709 M☉)"
+      "verdict": "tension — Hénault-Brunet, Hayduk & Thompson 2026 (32.0×10³ M☉) exceeds Chen et al. 2025 (709 M☉)"
     }
   }
 };

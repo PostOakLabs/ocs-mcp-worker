@@ -13,12 +13,12 @@
       },
       "output_payload": {
         "allowed_window_M_solar": {
-          "lower": 8200,
+          "lower": 32000,
           "upper": 709
         },
         "tension_detected": true,
         "tension_direction": "lower_bound_exceeds_upper_limit",
-        "n_constraints_active": 10,
+        "n_constraints_active": 13,
         "constraint_lanes_active": [
           "kinematics",
           "propermotion",
@@ -26,13 +26,13 @@
           "accretion",
           "nbody"
         ],
-        "lower_bound_source": "Häberle et al. 2024",
+        "lower_bound_source": "Hénault-Brunet, Hayduk & Thompson 2026",
         "upper_limit_source": "Chen et al. 2025",
         "epsilon_adaf": 0.001,
         "rho_inf_kg_m3": 1e-21,
-        "verdict": "tension — Häberle et al. 2024 (8,200 M☉) exceeds Chen et al. 2025 (709 M☉)"
+        "verdict": "tension — Hénault-Brunet, Hayduk & Thompson 2026 (32.0×10³ M☉) exceeds Chen et al. 2025 (709 M☉)"
       },
-      "golden_hash": "cd220168816cc14ab51fa7c402ef838592caaa61304db350a7bb0f6efed6e23f"
+      "golden_hash": "fa33c8a7d9c1c77b0bbccda1e0ee58f091e466a660e7b7712b909afd2c5368e8"
     },
     {
       "name": "kinematics_timing_only",
@@ -46,23 +46,23 @@
       },
       "output_payload": {
         "allowed_window_M_solar": {
-          "lower": null,
+          "lower": 16600,
           "upper": 6000
         },
-        "tension_detected": false,
-        "tension_direction": null,
-        "n_constraints_active": 5,
+        "tension_detected": true,
+        "tension_direction": "lower_bound_exceeds_upper_limit",
+        "n_constraints_active": 6,
         "constraint_lanes_active": [
           "kinematics",
           "timing"
         ],
-        "lower_bound_source": null,
+        "lower_bound_source": "Goold et al. 2026",
         "upper_limit_source": "Bañares-Hernández et al. 2025",
         "epsilon_adaf": 0.001,
         "rho_inf_kg_m3": 1e-21,
-        "verdict": "upper limit only: < 6,000 M☉"
+        "verdict": "tension — Goold et al. 2026 (16.6×10³ M☉) exceeds Bañares-Hernández et al. 2025 (6,000 M☉)"
       },
-      "golden_hash": "eb76aeb6b9b0bdf20b9f725ef8125b2a1d32cbec64dd4af05cb9ef4e0c66a976"
+      "golden_hash": "32fcf8f6ff03ea600819fbd1ce9da59d07d4b33a4d7a1b4f81931d18c5202945"
     }
   ]
 }

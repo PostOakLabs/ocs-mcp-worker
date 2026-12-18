@@ -28,7 +28,7 @@ const JWST_L_LIMIT = 1e28;  // 10^35 erg/s → 10^28 W
 const JWST_C_S     = 1.0e4; // m/s (~10 km/s, typical GC-core sound speed)
 
 // Full IMBH constraint set — mirrors window.OCS_MEASUREMENTS.imbh in
-// repo/tools/data/measurements.js (all 10 entries, same id/method/limitType/value).
+// repo/tools/data/measurements.js (all 13 entries, same id/method/limitType/value).
 // computeConstraintWindow() ignores 'detection'/'noEvidence' for lo/hi, but the
 // full list is needed so n_constraints_active matches the browser tool's count.
 // Keep in sync with measurements.js and worker.mjs.
@@ -43,6 +43,9 @@ const IMBH_CONSTRAINTS = [
   { id: 'chen2025jwst',       year: 2025, authors: 'Chen et al.',                          limitType: 'parameterDependent', method: 'accretion',    value: null },
   { id: 'gonzalezprieto2025', year: 2025, authors: 'González Prieto, Rodriguez & Cabrera', limitType: 'detection',          method: 'nbody',        value: 5e4 },
   { id: 'trapum2026',         year: 2026, authors: 'TRAPUM (Colom i Bernadich et al.)',    limitType: 'upper',              method: 'timing',       value: 8e4 },
+  { id: 'goold2026',          year: 2026, authors: 'Goold et al.',                         limitType: 'lower',              method: 'kinematics',   value: 1.66e4 },
+  { id: 'henaultbrunet2026',  year: 2026, authors: 'Hénault-Brunet, Hayduk & Thompson',    limitType: 'detection',          method: 'propermotion', value: 4.5e4 },
+  { id: 'henaultbrunet2026lo', year: 2026, authors: 'Hénault-Brunet, Hayduk & Thompson',   limitType: 'lower',              method: 'propermotion', value: 3.2e4 },
 ];
 
 // Constraint computation helpers
